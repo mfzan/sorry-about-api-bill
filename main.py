@@ -11,9 +11,10 @@ run produces byte-identical output.
 import os
 import stat
 
-# The entry itself: 19 words, 110 characters. Good news / bad news is
+# The entry itself: 19 words, 104 characters. Good news / bad news is
 # the oldest joke shape in the book, and the twist is that the safety
-# check was the spend. The last sentence is the agent, mid-panic,
+# check was the spend — the alert only proved itself by eating the
+# budget it was guarding. The last sentence is the agent, mid-panic,
 # trying not to get switched off.
 ENTRY = (
     "Good news: the budget alert works. "
